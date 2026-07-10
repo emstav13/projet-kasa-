@@ -1,0 +1,46 @@
+.footer {
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 60px 0;
+}
+
+.footer__logo {
+  width: 122px;
+}
+
+.footer__copyright {
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+}
+@media screen and (max-width: 768px) {
+
+  .footer {
+    padding: 65px 0 45px;
+    gap: 65px;
+  }
+
+  .footer__logo {
+    width: 122px;
+  }
+
+  .footer__copyright {
+    font-size: 12px;
+    line-height: 18px;
+    text-align: center;
+  }
+
+}
+
+@media screen and (max-width:1024px) and (min-width:769px){
+
+  .footer{
+    padding:60px 0;
+  }
+
+}

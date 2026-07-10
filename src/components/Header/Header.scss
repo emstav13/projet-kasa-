@@ -1,0 +1,68 @@
+.header {
+  max-width: 1240px;
+  width: 100%;
+  margin: 45px auto 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  width: 210px;
+}
+
+.header__nav {
+  display: flex;
+  gap: 57px;
+}
+
+.header__link {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.header__link.active {
+  text-decoration: underline;
+}
+@media screen and (max-width: 768px) {
+
+  .header {
+    margin: 20px;
+    width: auto;
+  }
+
+  .header__logo {
+    width: 110px;   // αντί για 145px
+  }
+
+  .header__nav {
+    gap: 12px;
+  }
+
+  .header__link {
+    font-size: 12px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+}
+
+@media screen and (max-width:1024px) and (min-width:769px){
+
+  .header{
+    margin:30px;
+  }
+
+  .header__logo{
+    width:170px;
+  }
+
+  .header__nav{
+    gap:35px;
+  }
+
+  .header__link{
+    font-size:18px;
+  }
+
+}

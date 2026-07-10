@@ -1,0 +1,67 @@
+.slideshow {
+  position: relative;
+}
+
+.slideshow__left,
+.slideshow__right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.slideshow__left {
+  left: 20px;
+}
+
+.slideshow__right {
+  right: 20px;
+}
+
+.slideshow__left img,
+.slideshow__right img {
+  width: 57px;
+  height: 57px;
+}
+
+.slideshow__counter {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 18px;
+}
+
+@media screen and (max-width:768px){
+
+  .slideshow{
+    height:255px;
+  }
+
+  .slideshow img{
+    height:255px;
+    object-fit:cover;
+  }
+
+  .slideshow__left img,
+  .slideshow__right img{
+    width:24px;
+    height:24px;
+  }
+
+  .slideshow__left{
+    left:10px;
+  }
+
+  .slideshow__right{
+    right:10px;
+  }
+
+  .slideshow__counter{
+    display:none;
+  }
+
+}

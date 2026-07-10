@@ -1,0 +1,14 @@
+.about {
+  max-width: 1240px;
+  margin: 40px auto;
+}
+
+.about__content {
+  width: 80%;
+  margin: 40px auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+

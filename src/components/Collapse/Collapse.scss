@@ -1,0 +1,61 @@
+.collapse {
+  width: 100%;
+}
+
+.collapse__header {
+  width: 100%;
+  background: #ff6060;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  padding: 15px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  cursor: pointer;
+
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.collapse__content {
+  background: #f6f6f6;
+  padding: 20px;
+  color: #000;
+}
+.arrow {
+  transition: transform .3s ease;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+.collapse__content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.collapse__content li {
+  color: #000;
+  margin-bottom: 8px;
+}
+
+@media screen and (max-width:768px){
+
+  .collapse__header{
+    font-size:13px;
+    padding:10px 15px;
+  }
+
+  .collapse__content{
+    padding:15px;
+    font-size:12px;
+  }
+
+}
