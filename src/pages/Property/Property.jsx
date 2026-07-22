@@ -15,55 +15,45 @@ function Property() {
   const logement = logements.find(
     (logement) => logement.id === id
   );
-
+ 
   if (!logement) {
     return <Navigate to="/404" replace />;
   }
 
   return (
-   <main className="property">
+    <div className="property">
+      <Slideshow pictures={logement.pictures} />
 
-  <Slideshow pictures={logement.pictures} />
+      <section className="property__info">
+        <div className="property__left">
+          <h1>{logement.title}</h1>
 
-  <section className="property__info">
+          <p>{logement.location}</p>
 
-    <div className="property__left">
+          <Tags tags={logement.tags} />
+        </div>
 
-      <h1>{logement.title}</h1>
+        <div className="property__right">
+          <Host host={logement.host} />
 
-      <p>{logement.location}</p>
+          <Rating rating={Number(logement.rating)} />
+        </div>
+      </section>
 
-      <Tags tags={logement.tags} />
+      <section className="property__collapse">
+        <Collapse title="Description">
+          <p>{logement.description}</p>
+        </Collapse>
 
+        <Collapse title="Équipements">
+          <ul>
+            {logement.equipments.map((equipment) => (
+              <li key={equipment}>{equipment}</li>
+            ))}
+          </ul>
+        </Collapse>
+      </section>
     </div>
-
-    <div className="property__right">
-
-      <Host host={logement.host} />
-
-      <Rating rating={Number(logement.rating)} />
-
-    </div>
-
-  </section>
-
-  <section className="property__collapse">
-
-    <Collapse title="Description">
-      <p>{logement.description}</p>
-    </Collapse>
-
-    <Collapse title="Équipements">
-      <ul>
-        {logement.equipments.map((equipment) => (
-          <li key={equipment}>{equipment}</li>
-        ))}
-      </ul>
-    </Collapse>
-
-  </section>
-
-</main>
   );
 }
 

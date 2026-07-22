@@ -13,7 +13,19 @@
 .property__left {
   flex: 1;
 }
+.property__left h1 {
+  color: #ff6060;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 5px;
+}
 
+.property__left p {
+  font-size: 18px;
+  color: #000;
+  margin-bottom: 20px;
+}
 .property__right {
   display: flex;
   flex-direction: column;
@@ -32,6 +44,15 @@
 }
 
 @media screen and (max-width:768px){
+
+  .property__left h1 {
+  font-size: 18px;
+}
+
+.property__left p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
 
   .property{
     margin:20px;

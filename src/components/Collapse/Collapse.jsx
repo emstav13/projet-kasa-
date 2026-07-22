@@ -16,12 +16,11 @@ function Collapse({ title, children }) {
           ▼
         </span>
       </button>
-
-      {isOpen && (
-        <div className="collapse__content">
-          {children}
-        </div>
-      )}
+<div className={`collapse__content ${isOpen ? "open" : ""}`}>
+  <div className="collapse__content-inner">
+    {children}
+  </div>
+</div>
     </div>
   );
 }

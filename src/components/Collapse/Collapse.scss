@@ -24,8 +24,24 @@
 
 .collapse__content {
   background: #f6f6f6;
-  padding: 20px;
   color: #000;
+
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+
+  transition:
+    max-height 0.35s ease,
+    opacity 0.35s ease;
+}
+
+.collapse__content.open {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.collapse__content-inner {
+  padding: 20px;
 }
 .arrow {
   transition: transform .3s ease;
