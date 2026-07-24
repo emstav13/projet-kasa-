@@ -43,11 +43,15 @@
 .collapse__content-inner {
   padding: 20px;
 }
-.arrow {
-  transition: transform .3s ease;
+
+.arrow img {
+  width: 20px;
+  height: 10px;
+  transition: transform 0.3s ease;
+  display: block;
 }
 
-.arrow.open {
+.arrow.open img {
   transform: rotate(180deg);
 }
 
@@ -62,16 +66,19 @@
   margin-bottom: 8px;
 }
 
-@media screen and (max-width:768px){
+@media screen and (max-width: 768px) {
 
-  .collapse__header{
-    font-size:13px;
-    padding:10px 15px;
+  .collapse__header {
+    font-size: 13px;
+    padding: 10px 15px;
   }
 
-  .collapse__content{
-    padding:15px;
-    font-size:12px;
+  .collapse__content {
+    font-size: 12px;
+  }
+
+  .collapse__content-inner {
+    padding: 15px;
   }
 
 }
